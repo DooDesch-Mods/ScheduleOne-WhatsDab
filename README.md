@@ -11,7 +11,7 @@
 > the whole interface is three web files rather than hand-built panels, and the mod's own C# is one
 > `Apps.Register` call plus the chat itself.
 
-![Version](https://img.shields.io/badge/version-1.1.0-blue)
+![Version](https://img.shields.io/badge/version-1.2.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Sideload](https://img.shields.io/badge/Sideload-required-orange)
@@ -133,7 +133,7 @@ stack.
 |-----------|------------------|
 | Schedule I | IL2CPP (current Steam public build) |
 | MelonLoader | `0.7.3+` |
-| [Sideload](https://www.nexusmods.com/schedule1/mods/2360) | `1.10.0+` - the framework that renders the app, and the source of the Enter key |
+| [Sideload](https://www.nexusmods.com/schedule1/mods/2360) | `1.37.0+` - the framework that renders the app, and the source of the Enter key |
 
 ## Installation
 
