@@ -11,7 +11,7 @@
 > [Sideload](https://thunderstore.io/c/schedule-i/p/DooDesch/Sideload/), which is also the mod to read if you
 > want to build your own phone app.
 
-![Version](https://img.shields.io/badge/version-1.0.2-blue)
+![Version](https://img.shields.io/badge/version-1.2.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
 ![Sideload](https://img.shields.io/badge/Sideload-required-orange)
@@ -60,7 +60,7 @@ Guide, the exact CSS subset and the layout rules that differ from a browser:
 ## Requirements
 
 **Schedule I** (IL2CPP) with **MelonLoader 0.7.3+** and
-**[Sideload](https://thunderstore.io/c/schedule-i/p/DooDesch/Sideload/) 1.10.0+** (pulled in as a dependency).
+**[Sideload](https://thunderstore.io/c/schedule-i/p/DooDesch/Sideload/) 1.37.0+** (pulled in as a dependency).
 
 ## Settings
 
