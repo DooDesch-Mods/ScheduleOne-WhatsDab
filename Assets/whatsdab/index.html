@@ -10,9 +10,9 @@
       <div class="brand"><img class="mark" src="glyph.png" alt=""><span class="brand-name">WhatsDab</span></div>
     </header>
     <div class="offline-body">
-      <div class="offline-title">Nobody to message yet</div>
-      <div class="offline-text">Chat is available while you're in a lobby.</div>
-      <div class="offline-text">Host or join one from the main menu.</div>
+      <div class="offline-title" data-l10n>Nobody to message yet</div>
+      <div class="offline-text" data-l10n>Chat is available while you're in a lobby.</div>
+      <div class="offline-text" data-l10n>Host or join one from the main menu.</div>
     </div>
   </section>
 
@@ -22,7 +22,7 @@
       <div class="badge" id="total">0</div>
     </header>
 
-    <input class="search" id="search" placeholder="Search chats" maxlength="40">
+    <input class="search" id="search" data-l10n placeholder="Search chats" maxlength="40">
 
     <div class="threads" id="threads"></div>
   </aside>
@@ -32,7 +32,7 @@
       <!-- Only ever visible in portrait, where the two panes cannot both fit and the list has to be left behind.
            Right-click does the same thing; this is the version you can see. Plain "<", not an arrow glyph: the
            game's TMP atlases carry Latin text and little else, so U+2190 draws as an empty box. -->
-      <button class="back" id="back" title="Back to chats">&lt;</button>
+      <button class="back" id="back">&lt;</button>
       <div class="avatar" id="head-avatar"></div>
       <div class="who">
         <div class="who-name" id="head-name"></div>
@@ -46,8 +46,8 @@
       <!-- data-typing: while the conversation is on screen the keyboard belongs to this box. Without it, somebody
            looking at a chat and starting to type walks forward, crouches and swaps two inventory slots - every
            letter is a game binding until a field holds the caret, and nobody opens a chat meaning to do that. -->
-      <input class="entry" id="entry" data-typing placeholder="Write a message" maxlength="500">
-      <button class="send" id="send">Send</button>
+      <input class="entry" id="entry" data-typing data-l10n placeholder="Write a message" maxlength="500">
+      <button class="send" id="send" data-l10n>Send</button>
     </div>
   </main>
 

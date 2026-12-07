@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using MelonLoader;
 using Sideload.Api;
 using WhatsDab.Chat;
@@ -32,8 +33,8 @@ namespace WhatsDab
             AppHandle app = Apps.Register(
                 id: "whatsdab",
                 bundlePrefix: "WhatsDab.Assets.whatsdab",
-                title: "WhatsDab",
-                iconLabel: "WhatsDab")
+                title: L10n.N("WhatsDab"),
+                iconLabel: L10n.N("WhatsDab"))
                 // Both, opening in landscape: the two-pane split is the better read when there is room for it, and
                 // naming portrait as well is what lets the player turn the phone. Everything that follows from the
                 // turn is in app.css - see the @media block there.

@@ -125,6 +125,12 @@ class WhatsDab {
     });
 
     $('back').addEventListener('click', () => this.#show('list'));
+    // A title attribute cannot carry data-l10n, so the back button's tooltip is set here and again on a language switch.
+    $('back').title = t('Back to chats');
+    window.addEventListener('languagechange', () => {
+      $('back').title = t('Back to chats');
+      this.render();
+    });
 
     // Right-click and Escape both arrive here, exactly as they do in the vanilla apps: inside a conversation they
     // step back to the list, and only from the list do they close WhatsDab. Not calling preventDefault is what
@@ -221,7 +227,7 @@ class WhatsDab {
    * what you can find are the same thing.
    */
   #preview({ group, preview }) {
-    return preview || (group ? 'Everyone in the lobby' : 'Private chat');
+    return preview || (group ? t('Everyone in the lobby') : t('Private chat'));
   }
 
   #matches(thread) {
@@ -264,11 +270,11 @@ class WhatsDab {
     }
 
     if (shown.length === 0) {
-      this.#threads.appendChild(el('div', 'empty', `Nothing matches "${this.#filter}"`));
+      this.#threads.appendChild(el('div', 'empty', t('Nothing matches "{0}"', this.#filter)));
     } else if (this.#peers === 0 && !this.#filter) {
       // A lobby of one still has a group thread, so the list is not empty - it is just pointless, and saying nothing
       // leaves the player wondering whether their friends failed to show up or the app failed to list them.
-      this.#threads.appendChild(el('div', 'empty', "You're the only one here so far."));
+      this.#threads.appendChild(el('div', 'empty', t("You're the only one here so far.")));
     }
 
     const total = threads.reduce((sum, t) => sum + t.unread, 0);
@@ -304,13 +310,13 @@ class WhatsDab {
     avatar.className = `avatar ${thread.group ? 'a-group' : `a${tint(thread.name)}`}`;
 
     $('head-name').textContent = thread.name;
-    $('head-sub').textContent = thread.typing ? 'typing...' : (thread.group ? 'group chat' : 'online');
+    $('head-sub').textContent = thread.typing ? t('typing...') : (thread.group ? t('group chat') : t('online'));
 
     this.#messages.replaceChildren();
 
     const items = thread.messages ?? [];
     if (items.length === 0) {
-      this.#messages.appendChild(el('div', 'empty', 'No messages yet. Say something.'));
+      this.#messages.appendChild(el('div', 'empty', t('No messages yet. Say something.')));
       this.#pin(thread.id, 0);
       return;
     }
@@ -319,7 +325,7 @@ class WhatsDab {
       this.#messages.appendChild(item.kind === 'day' ? el('div', 'day', item.text) : this.#bubble(thread, item));
     }
 
-    if (thread.typing) this.#messages.appendChild(el('div', 'typing', `${clamp(thread.name, 24)} is typing...`));
+    if (thread.typing) this.#messages.appendChild(el('div', 'typing', t('{0} is typing...', clamp(thread.name, 24))));
 
     this.#pin(thread.id, items.length);
   }

@@ -51,6 +51,8 @@
        without saying so out loud. See Workspace/build/Deploy.props. -->
   <Import Project="$(MSBuildThisFileDirectory)../Workspace/build/Deploy.props" Condition="Exists('$(MSBuildThisFileDirectory)../Workspace/build/Deploy.props')" />
   <Import Project="$(MSBuildThisFileDirectory)Workspace/build/Deploy.props" Condition="Exists('$(MSBuildThisFileDirectory)Workspace/build/Deploy.props')" />
+  <!-- Shared gettext-style localization (DooDesch.Localization.L10n); after the Workspace Remove above. -->
+  <Import Project="$(WorkspaceLibPath)/../build/L10n.props" Condition="Exists('$(WorkspaceLibPath)/../build/L10n.props')" />
 
 
   <ItemGroup>
@@ -124,6 +126,9 @@
   <ItemGroup>
     <EmbeddedResource Include="Assets/whatsdab/*" Exclude="Assets/whatsdab/preview.html;Assets/whatsdab/s1-mock.js;Assets/whatsdab/sideload-preview.*;Assets/whatsdab/dom-surface.js">
       <LogicalName>WhatsDab.Assets.whatsdab.%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Assets/whatsdab/Localization/*.json">
+      <LogicalName>WhatsDab.Assets.whatsdab.Localization.%(Filename)%(Extension)</LogicalName>
     </EmbeddedResource>
   </ItemGroup>
 

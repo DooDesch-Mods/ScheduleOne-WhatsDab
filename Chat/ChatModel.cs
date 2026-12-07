@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using System.Globalization;
 
 namespace WhatsDab.Chat
@@ -227,8 +228,8 @@ namespace WhatsDab.Chat
         internal static string DayLabel(DateTime at, DateTime now)
         {
             DateTime today = now.Date;
-            if (at.Date == today) return "Today";
-            if (at.Date == today.AddDays(-1)) return "Yesterday";
+            if (at.Date == today) return L10n.T("Today");
+            if (at.Date == today.AddDays(-1)) return L10n.T("Yesterday");
             return at.ToString("d MMMM", CultureInfo.InvariantCulture);
         }
 
