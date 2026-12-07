@@ -17,7 +17,7 @@
 ![Sideload](https://img.shields.io/badge/Sideload-required-orange)
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/whatsdab.svg)](https://polyfill.doomods.com/mod/whatsdab)
 
-[![MLVScan WhatsDab.dll](https://mlvscan.com/attestations/att_gHZQUXH6NSZSxgWupVf5H9GA/badge.svg)](https://mlvscan.com/attestations/att_gHZQUXH6NSZSxgWupVf5H9GA)
+[![MLVScan WhatsDab.dll](https://mlvscan.com/attestations/att_qbY9clYGjytkOJHkGxqXzzAC/badge.svg)](https://mlvscan.com/attestations/att_qbY9clYGjytkOJHkGxqXzzAC)
 
 **[Source](https://github.com/DooDesch-Mods/ScheduleOne-WhatsDab)** · **[Sideload](https://github.com/DooDesch-Mods/ScheduleOne-Sideload)** · **[Wiki / docs](https://github.com/DooDesch-Mods/ScheduleOne-Sideload/wiki)** · **[Support](https://support.doodesch.de/whatsdab)**
 
