@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using System;
 using System.Collections.Generic;
 using Il2CppScheduleOne.PlayerScripts;
@@ -88,7 +89,7 @@ namespace WhatsDab.Lobby
             }
             catch { }
             string s = steamId.ToString();
-            return "Player " + (s.Length > 4 ? s.Substring(s.Length - 4) : s);
+            return L10n.T("Player {0}", s.Length > 4 ? s.Substring(s.Length - 4) : s);
         }
     }
 }

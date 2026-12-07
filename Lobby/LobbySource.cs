@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using WhatsDab.Chat;
 using Thread = WhatsDab.Chat.Thread;
 
@@ -150,7 +151,7 @@ namespace WhatsDab.Lobby
             _threadsRevision = ChatStore.Revision;
 
             _threads.Clear();
-            _threads.Add(BuildThread("everyone", "Everyone", true, ChatStore.GroupKey));
+            _threads.Add(BuildThread("everyone", L10n.T("Everyone"), true, ChatStore.GroupKey));
 
             foreach (Contact contact in Contacts.All)
                 _threads.Add(BuildThread(contact.SteamId.ToString(), contact.Name, false, contact.SteamId));
@@ -164,7 +165,7 @@ namespace WhatsDab.Lobby
             {
                 thread.Messages.Add(new Message
                 {
-                    From = m.Mine ? "You" : Contacts.NameOf(m.SenderId),
+                    From = m.Mine ? L10n.T("You") : Contacts.NameOf(m.SenderId),
                     Text = m.Text,
                     At = DateTimeOffset.FromUnixTimeSeconds(m.UnixSeconds).ToLocalTime().DateTime,
                     Mine = m.Mine,

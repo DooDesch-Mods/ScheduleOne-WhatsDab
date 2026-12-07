@@ -1,3 +1,4 @@
+using DooDesch.Localization;
 using Sideload.Api;
 
 namespace WhatsDab.Chat
@@ -156,7 +157,7 @@ namespace WhatsDab.Chat
                     // for a group than for one person, and the answer is a sentence - so the page owns it and this
                     // side just declines to invent one.
                     .Add("preview", last == null ? ""
-                                                : (last.Mine ? "You: " : thread.Group ? last.From + ": " : "") + last.Text)
+                                                : last.Mine ? L10n.T("You: {0}", last.Text) : (thread.Group ? last.From + ": " : "") + last.Text)
                     .Add("time", last == null ? "" : ChatModel.Clock(last.At)));
             }
 

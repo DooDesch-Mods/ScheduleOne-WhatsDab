@@ -1,0 +1,16 @@
+{
+  "Back to chats": "チャットに戻る",
+  "Everyone in the lobby": "ロビーの全員",
+  "Private chat": "個人チャット",
+  "Nothing matches \"{0}\"": "「{0}」に一致するものはありません",
+  "You're the only one here so far.": "今のところ、ここにいるのはあなただけです。",
+  "typing...": "入力中...",
+  "group chat": "グループチャット",
+  "online": "オンライン",
+  "No messages yet. Say something.": "まだメッセージがありません。何か送ってみましょう。",
+  "{0} is typing...": "{0} が入力中...",
+  "Search chats": "チャットを検索",
+  "Write a message": "メッセージを入力",
+  "Chat is available while you're in a lobby.": "チャットはロビーに参加している間に利用できます。",
+  "Host or join one from the main menu.": "メインメニューからロビーを作成するか、参加してください。"
+}

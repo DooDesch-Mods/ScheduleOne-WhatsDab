@@ -1,0 +1,16 @@
+{
+  "Back to chats": "返回聊天",
+  "Everyone in the lobby": "大厅里的所有人",
+  "Private chat": "私聊",
+  "Nothing matches \"{0}\"": "没有与\"{0}\"匹配的结果",
+  "You're the only one here so far.": "目前这里只有你一个人。",
+  "typing...": "正在输入...",
+  "group chat": "群聊",
+  "online": "在线",
+  "No messages yet. Say something.": "还没有消息。说点什么吧。",
+  "{0} is typing...": "{0} 正在输入...",
+  "Search chats": "搜索聊天",
+  "Write a message": "输入消息",
+  "Chat is available while you're in a lobby.": "只有在大厅中时才能使用聊天。",
+  "Host or join one from the main menu.": "请从主菜单创建或加入一个大厅。"
+}
