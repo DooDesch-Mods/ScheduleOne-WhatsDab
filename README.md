@@ -4,6 +4,8 @@
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2361) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/WhatsDab/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-WhatsDab/releases)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2361) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-WhatsDab/releases/latest).
+
 > Text the people in your lobby from the phone you already carry. Threads, unread counts, group chat and
 > one-to-one, in both orientations.
 >
