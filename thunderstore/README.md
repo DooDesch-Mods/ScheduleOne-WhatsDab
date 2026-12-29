@@ -6,6 +6,8 @@
 >
 > - **Sideload:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2360) · [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-Sideload/releases/latest)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/2361) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-WhatsDab/releases/latest).
+
 > **Text the people in your lobby from the phone you already carry.** Threads, unread counts, group and one
 > to one chat, in both orientations. Written as three web files on
 > [Sideload](https://thunderstore.io/c/schedule-i/p/DooDesch/Sideload/), which is also the mod to read if you
