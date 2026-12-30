@@ -180,6 +180,21 @@ is also the mechanism players use to reskin an app.
 - Without Sideload installed the shim binds nothing, every call is a no op and the mod simply does nothing
   rather than throwing.
 
+## Build it yourself
+
+You need Windows, the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0), and Schedule I with MelonLoader and
+this mod's requirements installed. Start the game once with them, then run this in an empty folder:
+
+```powershell
+git clone https://github.com/DooDesch-Mods/ScheduleOne-Stash Stash
+git clone https://github.com/DooDesch-Mods/ScheduleOne-WhatsDab
+powershell -ExecutionPolicy Bypass -File Stash/tools/copy-game-libs.ps1 -GameRoot "C:\Program Files (x86)\Steam\steamapps\common\Schedule I"
+dotnet build ScheduleOne-WhatsDab -c Release
+```
+
+The DLL is in `ScheduleOne-WhatsDab/bin/Release/net6.0/`. [Stash](https://github.com/DooDesch-Mods/ScheduleOne-Stash) holds the build files my mods share, and the
+script copies the DLLs you need out of your own game. Pull requests are welcome.
+
 ## Use as a dependency
 
 WhatsDab is a finished mod and has no public API. If your mod needs part of what it does, ask first instead of copying its code.
